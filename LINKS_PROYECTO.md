@@ -51,6 +51,7 @@ https://drive.google.com/file/d/1dIWGbWjCKiGiG-PtSdJIuOW5sK303Qd9/view?usp=drive
 ### Monitoreo y observabilidad
 - `docs/evidencias/prometheus-targets.png`
 - `docs/evidencias/grafana-dashboard.png`
+- `docs/evidencias/grafana-dashboard-detalle.png`
 
 ### API
 - `docs/evidencias/swagger-api.png`

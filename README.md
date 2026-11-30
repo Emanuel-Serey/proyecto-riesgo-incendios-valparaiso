@@ -687,6 +687,7 @@ Las evidencias se encuentran en:
 docs/evidencias/
 ├── prometheus-targets.png
 ├── grafana-dashboard.png
+├── grafana-dashboard-detalle.png
 ├── hpa-escalado.png
 └── kubectl-top-pods.png
 ```
@@ -766,6 +767,7 @@ Actualmente incluyen:
 ```text
 github-actions-ci-cd.png
 grafana-dashboard.png
+grafana-dashboard-detalle.png
 hpa-escalado.png
 k6-resultados.png
 kubectl-top-pods.png
