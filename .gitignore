@@ -18,3 +18,5 @@ venv/
 data/reportes/**
 backups/
 *.dump
+
+videos_capsulas/

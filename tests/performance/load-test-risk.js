@@ -16,7 +16,7 @@ export const options = {
 
 export default function () {
   const res = http.get(
-    'http://host.docker.internal:30080/api/riesgo/Casablanca'
+    'http://localhost:30080/api/riesgo/Casablanca'
   );
 
   check(res, {
