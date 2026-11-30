@@ -14,17 +14,20 @@ https://github.com/Emanuel-Serey/proyecto-riesgo-incendios-valparaiso
 ## API / Swagger
 https://incendios-valparaiso.brazilsouth.cloudapp.azure.com/api/docs
 
-## Informe Técnico Final
-`docs/Informe_Tecnico_Final_Integrado_Grupo1.pdf`
+## Carpeta de cápsulas
+https://drive.google.com/drive/folders/1xNb2r2AJrRzJenjh5TfIsjEcywqQO-k8?usp=sharing
 
 ## Cápsula Técnica
-`videos_capsulas/Capsula_Tecnica_Equipo1.mp4`
+https://drive.google.com/file/d/1Gm8AAFf3qrg1HbrOiC6bzVBWJfLCrjUi/view?usp=drive_link
 
 ## Pitch Ejecutivo
-`videos_capsulas/Pitch_Ejecutivo_Equipo1.mp4`
+https://drive.google.com/file/d/1xMbhZdIPVqVlsqFKbCi-FviJIClfglTo/view?usp=drive_link
 
 ## Manual de Usuario
-`videos_capsulas/Manual_Usuario_Equipo1.mp4`
+https://drive.google.com/file/d/1dIWGbWjCKiGiG-PtSdJIuOW5sK303Qd9/view?usp=drive_link
+
+## Informe Técnico Final
+`docs/Informe_Tecnico_Final_Integrado_Grupo1_FINAL.pdf`
 
 ## Presentación de la Cápsula Técnica
 `presentacion_capsula/PPT_Capsula_Tecnica_Equipo1.pdf`
