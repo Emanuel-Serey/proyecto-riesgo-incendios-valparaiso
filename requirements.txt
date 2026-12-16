@@ -11,7 +11,7 @@ fastapi
 uvicorn
 requests
 
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 joblib
 
 prometheus-fastapi-instrumentator
