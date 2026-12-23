@@ -31,4 +31,4 @@ PyJWT
 pwdlib[argon2]
 
 Pillow
-ImageHash==4.3.2
+ImageHash==5.0.3
